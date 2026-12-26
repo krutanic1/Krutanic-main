@@ -11,7 +11,7 @@ const Dialog = ({ isOpen, onClose, fullname, errorMessage, email, counselor, dom
 
   // Create WhatsApp message with user details
   const whatsappMessage = `Hello,\n I am ${fullname}.\n Email: ${email}.\n Domain: ${domain}.\n Opted Month: ${monthOpted}.\n Kindly confirm my details`;
-  const whatsappLink = `https://wa.me/917795680178?text=${encodeURIComponent(whatsappMessage)}`;
+  const whatsappLink = `mailto:bhumika@krutanic.org?subject=Dashboard%20Access&body=${encodeURIComponent(whatsappMessage)}`;
 
   return (
     <div style={styles.modal}>
@@ -37,7 +37,7 @@ const Dialog = ({ isOpen, onClose, fullname, errorMessage, email, counselor, dom
             </p>
             <div className="mt-4 p-3 bg-blue-50 border-l-4 border-blue-500 rounded">
               <p className="text-sm text-gray-700">
-                <strong>Note:</strong> Please contact your assigned operations executive <br />Bhumika HK <br /> 7795680178<br /> bhumika@krutanic.org
+                <strong>Note:</strong> Please contact your assigned operations executive <br />Bhumika HK <br /> bhumika@krutanic.org
               </p>
               <a
                 href={whatsappLink}

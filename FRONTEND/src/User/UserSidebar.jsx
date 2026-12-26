@@ -89,7 +89,6 @@ const UserSidebar = ({ isSidebarOpen, setIsSidebarOpen }) => {
   };
 
   const handleUpgradeClick = () => {
-    const phoneNumber = "7795680178";
     const name = userData?.fullname || "Student";
     const email = userData?.email || "No Email";
     const course = courseName || "Course";
@@ -97,8 +96,7 @@ const UserSidebar = ({ isSidebarOpen, setIsSidebarOpen }) => {
     const message = `Hello, I want to upgrade to pro.\nName: ${name}\nEmail: ${email}\nCourse: ${course}`;
     const encodedMessage = encodeURIComponent(message);
 
-    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
-    window.open(whatsappUrl, "_blank");
+    window.location.href = `mailto:support@krutanic.com?subject=Upgrade%20to%20Pro&body=${encodedMessage}`;
   };
 
   const isActive = (path) => location.pathname.toLowerCase() === path.toLowerCase();

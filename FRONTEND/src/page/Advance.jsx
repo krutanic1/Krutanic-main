@@ -816,9 +816,6 @@ const Advance = () => {
               </div>
            </div>
            <div style={{ display: 'flex', gap: '1.5rem', alignItems: 'center' }}>
-              <button onClick={() => window.location.href='tel:9380736449'} className="adv-sticky-call">
-                 <PhoneCall size={15} /> Request a Callback
-              </button>
               <button className="adv-sticky-btn" onClick={() => { document.getElementById('catalog')?.scrollIntoView({ behavior: 'smooth' }); }}>
                  View Catalog
               </button>

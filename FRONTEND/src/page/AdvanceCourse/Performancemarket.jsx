@@ -445,7 +445,6 @@ const Performancemarket = () => {
               </div>
            </div>
            <div className="flex gap-6 items-center">
-              <button onClick={() => window.location.href='tel:9380736449'} className="text-xs font-black uppercase hidden xl:flex items-center gap-2 hover:opacity-80 transition-all text-white"><PhoneCall size={14} /> Request a Callback</button>
               <ApplyNowButton 
                  courseValue="Performance Marketing" 
                  label="Connect Now" 

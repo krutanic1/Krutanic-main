@@ -32,7 +32,7 @@ const FinalCTASection = ({ onOpenForm }) => {
             </button>
             
             <a 
-              href="https://api.whatsapp.com/send?phone=919380736449" 
+              href="mailto:support@krutanic.com?subject=Mentorship%20Program" 
               target="_blank" 
               rel="noreferrer"
               className="w-full sm:w-auto px-8 py-4 bg-white/5 hover:bg-white/10 border border-white/10 text-white font-bold rounded-2xl backdrop-blur-sm transition-all duration-300 flex items-center justify-center gap-3"

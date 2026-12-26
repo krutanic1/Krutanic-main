@@ -445,7 +445,7 @@ const AdvanceCourses = () => {
         </div>
 
         <p className="text-[10px] md:text-sm font-black tracking-wider flex items-center justify-center gap-2 relative z-10 drop-shadow-sm uppercase">
-          <span>Feel free to reach out to us at <a href="tel:9380736449" className="hover:text-white/80 transition-colors bg-white/10 px-2 py-0.5 rounded-lg border border-white/20">9380736449</a> or simply</span>
+          <span>Feel free to reach out to us or simply</span>
           <button
             onClick={() => setShowApplyForm(true)}
             className="group flex items-center gap-1.5 bg-white text-[#f15b29] px-4 py-1 rounded-full text-[9px] md:text-xs font-black shadow-lg hover:scale-105 transition-all duration-300 active:scale-95"

@@ -43,7 +43,7 @@ const FlexiblePaymentOption = () => {
           
          <div className="fixed bottom-16 animate-bounce bg-green-800 right-7 z-50 px-3 py-2 rounded-full">
         <a
-          href="https://api.whatsapp.com/send?phone=919380736449&text=Hello%20Krutanic%20Team,%0A%0AI%20have%20some%20queries%20regarding%20my%20course.%0A%0AThank%20you!"
+          href="mailto:support@krutanic.com?subject=Course%20Query&body=Hello%20Krutanic%20Team,%0A%0AI%20have%20some%20queries%20regarding%20my%20course.%0A%0AThank%20you!"
           target="_blank"
           rel="noopener noreferrer"
         >

@@ -40,7 +40,7 @@ const PaymentsPage = () => {
         const name = userData?.fullname || "Student";
         const email = userData?.email || "";
         const msg = `Hello, I need help with my payment.\nName: ${name}\nEmail: ${email}\nDomain: ${domainName}\nProgram: ${enrollment?.program || ""}\nPaid: ${fmt(paidAmount)} / ${fmt(programPrice)}\nRemaining: ${fmt(remainingAmount)}`;
-        window.open(`https://wa.me/917795680178?text=${encodeURIComponent(msg)}`, "_blank");
+        window.location.href = `mailto:support@krutanic.com?subject=Payment%20Support&body=${encodeURIComponent(msg)}`;
     };
 
     if (loading) {

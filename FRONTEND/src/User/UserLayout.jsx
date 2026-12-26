@@ -34,13 +34,11 @@ const UserLayout = () => {
   }, [userId]);
 
   const handleWhatsAppSupport = () => {
-    const phoneNumber = "7795680178";
     const name = userData?.fullname || "Student";
     const email = userData?.email || "No Email";
     const message = `Hello, I need support.\nName: ${name}\nEmail: ${email}`;
     const encodedMessage = encodeURIComponent(message);
-    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
-    window.open(whatsappUrl, "_blank");
+    window.location.href = `mailto:support@krutanic.com?subject=Support%20Request&body=${encodedMessage}`;
   };
 
   return (

@@ -73,7 +73,7 @@ const Mentorship = () => {
 
       {/* Floating WhatsApp for Mentorship */}
       <a
-        href="https://api.whatsapp.com/send?phone=919380736449&text=Hello%20Krutanic%20Team,%20I'm%20interested%20in%20the%20Mentorship%20Program."
+        href="mailto:support@krutanic.com?subject=Mentorship%20Program&body=Hello%20Krutanic%20Team,%20I'm%20interested%20in%20the%20Mentorship%20Program."
         target="_blank"
         rel="noopener noreferrer"
         style={{

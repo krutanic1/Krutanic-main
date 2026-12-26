@@ -854,9 +854,6 @@ const GenerativeAI = () => {
             <p className="text-xl text-gray-400 mb-12">Join the next cohort of AI leaders and start building agentic systems that matter.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                <ApplyNowButton courseValue="Generative AI" />
-               <button onClick={() => window.location.href='tel:9380736449'} className="px-8 py-3 rounded-full border border-white/10 hover:bg-white/5 transition-all flex items-center gap-2 font-bold">
-                  <PhoneCall size={18} /> Request a Callback
-               </button>
             </div>
          </div>
       </section>
@@ -874,7 +871,6 @@ const GenerativeAI = () => {
               </div>
            </div>
            <div className="flex gap-6 items-center">
-              <button onClick={() => window.location.href='tel:9380736449'} className="text-xs font-black uppercase hidden xl:flex items-center gap-2 hover:opacity-80 transition-all text-white"><PhoneCall size={14} /> Request a Callback</button>
               <ApplyNowButton 
                  courseValue="Generative AI" 
                  label="Connect Now" 

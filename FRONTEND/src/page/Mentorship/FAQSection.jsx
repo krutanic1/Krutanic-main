@@ -47,7 +47,7 @@ const FAQSection = () => {
               <div className="p-6 bg-slate-50 rounded-2xl border border-slate-100 shadow-sm">
                 <p className="text-sm font-bold text-slate-800 mb-2">Still have questions?</p>
                 <a 
-                  href="https://api.whatsapp.com/send?phone=919380736449" 
+                  href="mailto:support@krutanic.com?subject=Mentorship%20FAQ" 
                   className="inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-700 transition-colors group"
                 >
                   Chat with our team on WhatsApp 

@@ -555,7 +555,7 @@ const PaymentSuccess = () => {
 
       {/* Floating WhatsApp Button */}
       <a
-        href={`https://wa.me/919380736449?text=${encodeURIComponent("Hi Krutanic Team,\nI am facing an issue while booking my Skill Evaluation Test slot.\nKindly help me resolve it.")}`}
+        href={`mailto:support@krutanic.com?subject=Skill%20Evaluation%20Test%20Support&body=${encodeURIComponent("Hi Krutanic Team,\nI am facing an issue while booking my Skill Evaluation Test slot.\nKindly help me resolve it.")}`}
         target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 z-50 bg-green-500 text-white rounded-full py-2 px-4 shadow-lg hover:scale-105 transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer shadow-green-500/30 font-semibold"

@@ -85,12 +85,6 @@ const Footer = () => {
                   <span>support@krutanic.com</span>
                 </a>
               </li>
-              <li>
-                <a href="tel:+919972231105" className="flex items-start gap-3 group text-gray-400 hover:text-white transition-colors text-sm font-medium">
-                  <FaPhoneAlt className="mt-1 shrink-0" />
-                  <span>+91 9972231105</span>
-                </a>
-              </li>
               <li className="flex items-start gap-3 text-gray-400 text-sm font-medium">
                 <FaMapMarkerAlt className="mt-1 shrink-0" />
                 <span className="leading-relaxed">Bengaluru, KA, India</span>
